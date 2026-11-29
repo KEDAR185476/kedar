@@ -1,6 +1,3 @@
-dgfn
-
-xxpxclass Solution {
 
     public boolean hasValidPath(char[][] grid) {sjv    sv
     SBGVDSVSfjff
