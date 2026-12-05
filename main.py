@@ -1,4 +1,4 @@
-class Solution:
+nhclass Solution:
     def maxLength(self, nums: List[int]) -> int:
         res = 0
         for i in range(len(nums)):
