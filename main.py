@@ -27,7 +27,7 @@ class Solution:
                 startNode = node
                 break
 
-        # If no such node exists, start from the first pair's first element
+        
         if startNode == -1:
             startNode = pairs[0][0]
 
